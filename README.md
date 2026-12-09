@@ -1,9 +1,8 @@
 <p align="center">
   <img
-    src="./banar.png.jpeg"
+    src="./mahmudul_github_banner.jpg"
     alt="Mahmudul Hasan Banner"
-    width="850"
-    height="250"
+    width="100%"
   />
 </p>
 
