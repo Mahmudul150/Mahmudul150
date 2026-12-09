@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="<img width="1344" height="756" alt="Gemini_Generated_Image_zidk21zidk21zidk" src="https://github.com/user-attachments/assets/56f3bc3c-75f4-4e6b-a02c-514b69d4d032" />
+  <img src="<img width="1344" height="756" alt="github banar img" src="https://github.com/user-attachments/assets/2c2dbfab-3067-4457-89e0-32f2fd63ab8d" />
 " alt="Mahmudul Hasan - Fullstack Developer Banner" width="100%" />
 </p>
 <h1 align="center">Hi 👋, I'm Mahmudul Hasan</h1>
