@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./banar.png"
+    src="./banar.png.jpeg"
     alt="Mahmudul Hasan Banner"
     width="100%"
   />
