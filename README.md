@@ -22,15 +22,12 @@ I’m a Full Stack Developer who loves turning complex real-world problems into 
 
 ## 🔍 Current Focus
 
-🚀 Exploring System Design and scalable backend architecture.
+ Exploring System Design and scalable backend architecture.
 
-💻 Building full-stack applications using Next.js, Node.js & Express.js.
+ Building full-stack applications using Next.js, Node.js & Express.js.
 
-🗄️ Working with PostgreSQL, Prisma ORM and database design.
+ Working with PostgreSQL, Prisma ORM and database design.
 
-🐳 Learning Docker, AWS and deployment technologies.
-
-📚 Improving problem-solving and software engineering skills.
 
 ---
 
