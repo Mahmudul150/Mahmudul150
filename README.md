@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="banner.png" alt="Mahmudul Hasan - Fullstack Developer Banner" width="100%" />
+</p>
 <h1 align="center">Hi 👋, I'm Mahmudul Hasan</h1>
 
 <p align="center">
