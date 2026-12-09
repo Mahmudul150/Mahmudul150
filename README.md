@@ -16,7 +16,7 @@
 
 👨‍💻 About Me
 
-I'm a passionate Full Stack Developer who loves building modern, responsive, and scalable web applications. I enjoy solving real-world problems through clean and maintainable code. My primary focus is backend development, REST API design, database management, and building secure server-side applications. I'm always eager to learn new technologies and improve my problem-solving skills.
+I’m a Full Stack Developer who loves turning complex real-world problems into clean, scalable web applications. While I work across the entire stack, my true strength lies in backend architecture, building secure REST APIs, and managing databases efficiently. I’m always curious to learn new tools and write maintainable code that makes a real impact.
 
 ---
 
