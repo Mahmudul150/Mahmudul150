@@ -6,10 +6,10 @@
   />
 </p>
 
-<h1 align="center">Hi 👋, I'm Mahmudul Hasan</h1>
+<h1 align="center">I'm Mahmudul Hasan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Next.js+TypeScript++Node.js+Express.js+PostgreSql+Prisma;Always+Learning+New+Technologies" />
 </p>
 
 ---
