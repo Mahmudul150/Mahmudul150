@@ -2,11 +2,11 @@
   <img
     src="./banar.png.jpeg"
     alt="Mahmudul Hasan Banner"
-    width="100%"
+    width="850"
+    height="250"
   />
 </p>
 
-<h1 align="center">Hi 👋, I'm Mahmudul Hasan</h1>
 <h1 align="center">Hi 👋, I'm Mahmudul Hasan</h1>
 
 <p align="center">
